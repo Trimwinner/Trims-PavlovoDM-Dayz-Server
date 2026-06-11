@@ -1,0 +1,28 @@
+FrameWidgetClass PavDMHudRoot
+{
+    position 0 0
+    size 1 1
+    visible 1
+    {
+        TextWidgetClass PavDMScoreText
+        {
+            position 0.78 0.035
+            size 0.2 0.035
+            text "SW 0  |  NE 0"
+            font "gui/fonts/sdf_MetronBook24"
+            color 1 1 1 1
+            halign right
+            valign center
+        }
+        TextWidgetClass PavDMMessageText
+        {
+            position 0.68 0.075
+            size 0.3 0.035
+            text ""
+            font "gui/fonts/sdf_MetronBook24"
+            color 1 1 1 1
+            halign right
+            valign center
+        }
+    }
+}
